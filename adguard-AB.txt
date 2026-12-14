@@ -1,4 +1,4 @@
-! 涓嶇炕杞� bufanche.com 鎵嬫満闅愮涓婁紶灞忚斀娓呭崟 AB 绾э紙A 绾э紜鍙兘褰卞搷鍔熻兘鐨� B 绾э級锛�1731 鏉★紝2026-11-26銆傝鏄庤 README.md銆傚惈 HaGeZi native tracker锛圙PL-3.0锛夋潯鐩€�
+! 针对中国移动，联通，电信的上报拦截。
 ||h4g3z1-native-apple.web.app^
 ||h4g3z1-native-huawei.web.app^
 ||h4g3z1-native-oppo-realme.web.app^
