@@ -1,4 +1,4 @@
-! 针对中国移动，联通，电信的上报拦截。
+
 ||h4g3z1-native-apple.web.app^
 ||h4g3z1-native-huawei.web.app^
 ||h4g3z1-native-oppo-realme.web.app^
